@@ -1,0 +1,4 @@
+*.onnx
+*.ort
+*.bin
+!.gitignore

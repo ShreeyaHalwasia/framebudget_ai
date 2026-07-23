@@ -1,0 +1,22 @@
+{
+  "device": "Replace with the exact CPU/GPU/device name",
+  "quality_source": "Replace with dataset and metric, for example validation mAP@0.50:0.95",
+  "warmup_runs": 20,
+  "measured_runs": 200,
+  "seed": 42,
+  "actions": [
+    {
+      "name": "detector_fp32_640",
+      "model_path": "../models/detector_fp32_640.onnx",
+      "model_variant": "detector-large",
+      "precision": "FP32",
+      "quality": 0.0,
+      "cadence": 1,
+      "resolution_scale": 1.0,
+      "switch_cost_ms": 0.2,
+      "input_shapes": {
+        "images": [1, 3, 640, 640]
+      }
+    }
+  ]
+}

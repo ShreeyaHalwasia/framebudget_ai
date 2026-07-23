@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "profile_type": "measured",
+  "created_at": "2026-07-15T05:38:28.019873+00:00",
+  "device": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel; 14 logical processors",
+  "runtime": "onnxruntime 1.23.2",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "logical_processors": 14,
+  "providers_requested": [
+    "CPUExecutionProvider"
+  ],
+  "measurement_method": "perf_counter_ns around synchronous InferenceSession.run after warmup",
+  "quality_source": "ONNX Model Zoo ImageNet validation result for SqueezeNet 1.0 opset 12: top-1 56.85%; not re-evaluated locally",
+  "actions": [
+    {
+      "action": {
+        "name": "squeezenet1_0_fp32_224_cpu",
+        "base_latency_ms": 11.28125,
+        "accuracy": 0.5685,
+        "memory_mb": 4.952956,
+        "cadence": 1,
+        "resolution_scale": 1.0,
+        "model_variant": "SqueezeNet 1.0",
+        "precision": "FP32",
+        "switch_cost_ms": 0.0
+      },
+      "measurements": {
+        "runs": 500,
+        "warmup_runs": 50,
+        "p50_ms": 11.28125,
+        "p95_ms": 36.785889999999995,
+        "p99_ms": 67.82166599999995,
+        "mean_ms": 14.707996599999998,
+        "std_ms": 12.644961368524278,
+        "min_ms": 3.1135,
+        "max_ms": 125.3831,
+        "throughput_fps": 67.99022512692179,
+        "deadline_ms": 16.67,
+        "inference_deadline_miss_rate": 0.256
+      },
+      "model_file": "squeezenet1.0-12.onnx",
+      "model_bytes": 4952956,
+      "model_sha256": "dec81a8684617770b3cf13fadc1d92565d1d453d23935fc6388b792d99c992bd",
+      "input_signature": [
+        {
+          "name": "data_0",
+          "shape": [
+            1,
+            3,
+            224,
+            224
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "output_signature": [
+        {
+          "name": "softmaxout_1",
+          "shape": [
+            1,
+            1000,
+            1,
+            1
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "input_data": "seeded synthetic tensor reused for each timed run",
+      "timing_scope": "synchronous inference; excludes preprocessing and postprocessing",
+      "memory_source": "model binary size; not runtime peak memory",
+      "providers": [
+        "CPUExecutionProvider"
+      ]
+    }
+  ]
+}

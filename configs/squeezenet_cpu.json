@@ -1,0 +1,23 @@
+{
+  "device": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel; 14 logical processors",
+  "quality_source": "ONNX Model Zoo ImageNet validation result for SqueezeNet 1.0 opset 12: top-1 56.85%; not re-evaluated locally",
+  "warmup_runs": 50,
+  "measured_runs": 500,
+  "seed": 42,
+  "actions": [
+    {
+      "name": "squeezenet1_0_fp32_224_cpu",
+      "model_path": "../models/squeezenet1.0-12.onnx",
+      "model_variant": "SqueezeNet 1.0",
+      "precision": "FP32",
+      "quality": 0.5685,
+      "cadence": 1,
+      "resolution_scale": 1.0,
+      "switch_cost_ms": 0.0,
+      "deadline_ms": 16.67,
+      "input_shapes": {
+        "data_0": [1, 3, 224, 224]
+      }
+    }
+  ]
+}
